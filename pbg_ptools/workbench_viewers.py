@@ -246,6 +246,7 @@ def get_viewers(ws_root) -> list:
     return [
         {
             "id": "pathway-tools",
+            "icon": "pathway",
             "title": "Pathway Tools — Omics Viewer",
             "description": (
                 "Overlay a study's PTools TSV exports (genes / reactions / "
